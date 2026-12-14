@@ -6,7 +6,7 @@ Voicey speaks five languages, chosen **per server**. Every reply, embed, and com
 | --- | --- | --- |
 | English | `en` | 🇬🇧 |
 | العربية | `ar` | 🇸🇦 |
-| Germany (German) | `de` | 🇩🇪 |
+| Deutsch | `de` | 🇩🇪 |
 | Español | `es` | 🇪🇸 |
 | Français | `fr` | 🇫🇷 |
 
